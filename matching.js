@@ -5,8 +5,8 @@
   const PROJECTS = [
     { id: 'cvtech', name: 'CvTech', skills: ['Flutter', 'Dart', 'Bun', 'TypeScript', 'MongoDB', 'Python', 'Ollama', 'LLM'],
       text: 'application mobile réseau social professionnel messagerie temps réel offres emploi recrutement profil génération CV intelligence artificielle modèle de langage prompts recommandation matching modération classification backend API REST BLoC PDF' },
-    { id: 'erudaxis', name: 'Erudaxis', skills: ['Flutter', 'Dart', 'React', 'JavaScript', 'Node.js', 'Express', 'MongoDB', 'LLM'],
-      text: 'ERP gestion scolaire production équipe agile scrum application mobile web backend API REST authentification rôles permissions sécurité chatbot intelligence artificielle tableaux de bord présences pointage maintenance performances' },
+    { id: 'erudaxis', name: 'Erudaxis', skills: ['Flutter', 'Dart', 'React', 'JavaScript', 'Node.js', 'Express', 'MongoDB', 'LLM', 'GitHub Actions'],
+      text: 'ERP gestion scolaire production équipe agile scrum application mobile web backend API REST authentification rôles permissions sécurité chatbot intelligence artificielle tableaux de bord présences pointage maintenance performances devops ci cd git versionnement fusion conflits intégration continue déploiement publication pipeline staging surveillance stockage S3 tests automatisés Jest Selenium Postman messagerie notifications' },
     { id: 'hanouti', name: 'Hanouti Manager', skills: ['Flutter', 'Dart', 'SQLite', 'Riverpod'],
       text: 'application mobile Android hors ligne gestion commerce épicerie ventes achats stock dépenses rapports PDF français arabe tests automatisés unitaires intégration widgets' },
     { id: 'screwpop', name: 'Screw Pop', skills: ['Unity', 'C#'],
