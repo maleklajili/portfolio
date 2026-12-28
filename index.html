@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Malek Lajili, ingénieure mobile, web et backend</title>
+<meta name="description" content="Portfolio de Malek Lajili, ingénieure en développement mobile, web et backend à Tunis : applications Flutter, sites web, API, fonctions d'IA et jeux Unity.">
+<meta property="og:title" content="Malek Lajili, ingénieure mobile, web et backend">
+<meta property="og:description" content="Applications Flutter, sites web, API, fonctions d'IA et jeux Unity.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23076b78'/%3E%3Cpath d='M7 23V9l9 9 9-9v14' fill='none' stroke='%23fff' stroke-width='4' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rethink+Sans:wght@400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#projets">Aller aux projets</a>
+
+<header class="hero">
+  <nav class="band" aria-label="Navigation principale">
+    <a class="name" href="#top">Malek Lajili</a>
+    <a href="#projets">Projets</a>
+    <a href="#web">Web et backend</a>
+    <a href="#matching">Matching</a>
+    <a href="#parcours">Parcours</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="band intro" id="top">
+    <div class="words">
+      <h1>Malek Lajili, ingénieure mobile, web et backend</h1>
+      <p>Je développe des applications Flutter, des interfaces web, les API qui les font tourner et les fonctions d'IA qu'on y ajoute. Je suis ingénieure junior chez Proservice, à Tunis.</p>
+      <p class="actions"><a class="btn" href="#projets">Voir les projets</a><a class="btn ghost" href="mailto:malekajili714@gmail.com">M'écrire</a></p>
+    </div>
+    <div class="phones">
+      <img class="phone a" src="images/screwpop-accueil.webp" width="600" height="1068" alt="Accueil du jeu Screw Pop">
+      <img class="phone b" src="images/hanouti-accueil.webp" width="585" height="1266" alt="Tableau de bord de l'application Hanouti Manager">
+      <img class="phone c" src="images/screwpop-niveau.webp" width="507" height="1100" alt="Un niveau du jeu Screw Pop">
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="band" id="projets">
+  <h2>Projets</h2>
+
+  <article class="lead" id="cvtech">
+    <div class="shot"><img src="images/cvtech-cv.webp" width="1200" height="800" alt="CV mis en page avec le modèle « moderne » de CvTech"></div>
+    <div>
+      <h3>CvTech</h3>
+      <p class="sub">Projet de fin d'études, janvier à juin 2026</p>
+      <p>Un réseau social professionnel sur mobile, qui aide à écrire son CV et à trouver les offres qui correspondent à son profil. L'image montre mon CV, mis en page par l'un de ses modèles.</p>
+      <ul>
+        <li>Application Flutter en 5 langues : fil d'actualité, messagerie, offres, profils, administration.</li>
+        <li>CV rédigé par un modèle de langage local (Ollama), puis exporté en PDF selon 5 modèles.</li>
+        <li>Score entre un profil et une offre, et détection de contenu toxique, écrits en Python.</li>
+        <li>Backend Bun et MongoDB développé en équipe.</li>
+      </ul>
+      <p class="tags">Flutter, Dart, Bun, TypeScript, MongoDB, Python, Ollama</p>
+      <p><a href="https://github.com/maleklajili/CvTech-mobile">Code de l'application</a></p>
+    </div>
+  </article>
+
+  <article class="work" id="erudaxis">
+    <div>
+      <h3>Erudaxis</h3>
+      <p class="sub">Proservice, depuis août 2026</p>
+    </div>
+    <div>
+      <p>Un ERP de gestion scolaire en production, utilisé par des établissements clients, de la crèche à la faculté. J'y travaille en équipe sur l'application mobile, le web et le backend.</p>
+      <p class="tags">Flutter, React, Node.js, Express, MongoDB</p>
+    </div>
+    <ul>
+      <li>Pointage du personnel et présences des élèves</li>
+      <li>Chatbot et intégration de modèles de langage</li>
+      <li>Tableaux de bord et application mobile</li>
+      <li>Rôles, permissions et sécurité des routes</li>
+    </ul>
+  </article>
+
+  <article class="lead flip" id="hanouti">
+    <div class="pair">
+      <img class="phone" src="images/hanouti-produits.webp" width="585" height="1266" loading="lazy" alt="Liste des produits dans Hanouti Manager">
+      <img class="phone" src="images/hanouti-stock.webp" width="585" height="1266" loading="lazy" alt="Suivi du stock dans Hanouti Manager">
+    </div>
+    <div>
+      <h3>Hanouti Manager</h3>
+      <p class="sub">Projet personnel, 2026</p>
+      <p>Une application Android pour gérer une petite épicerie de quartier tunisienne : produits, achats, ventes, stock, dépenses et bénéfices.</p>
+      <ul>
+        <li>Fonctionne entièrement hors ligne, avec une base SQLite sur le téléphone.</li>
+        <li>En français et en arabe, avec l'affichage de droite à gauche.</li>
+        <li>Montants calculés en millimes entiers, jamais en nombres à virgule.</li>
+        <li>174 tests automatisés, tous réussis.</li>
+      </ul>
+      <p class="tags">Flutter, Riverpod, SQLite, rapports PDF</p>
+      <p class="note">Captures faites avec des données d'exemple.</p>
+    </div>
+  </article>
+</section>
+
+<section class="web" id="web">
+  <div class="band">
+    <h2>Web et backend</h2>
+    <div class="route">
+      <div>
+        <h3>Une requête, de l'application au score</h3>
+        <p>Voici ce que fait la route <code>GET /jobs/matches</code> que j'ai écrite pour CvTech.</p>
+        <ol class="steps">
+          <li><b>Application Flutter</b>Elle demande les offres qui correspondent à la personne connectée.</li>
+          <li><b>Serveur Bun</b>Il vérifie l'identité avant d'appeler le contrôleur.</li>
+          <li><b>MongoDB</b>Le profil, les expériences, les compétences et les offres sont lus en parallèle.</li>
+          <li><b>Script Python</b>Il reçoit le tout en JSON, note chaque offre sur 100 et les trie.</li>
+        </ol>
+      </div>
+      <figure>
+        <pre><code>{
+  "title": "Développeur mobile Flutter",
+  "matchScore": 70
+},
+{
+  "title": "Développeur backend",
+  "matchScore": 29
+},
+{
+  "title": "Comptable",
+  "matchScore": 6
+}</code></pre>
+        <figcaption>Extrait de la sortie du script, pour un profil Flutter et trois offres d'exemple.</figcaption>
+      </figure>
+    </div>
+    <ul class="rows">
+      <li id="erudaxis-web"><h3>Erudaxis, web et API</h3><p>Écrans de présence, de pointage et de tableau de bord, avec les routes, les permissions et les tests côté serveur.</p><p class="tags">React, Material UI, Node.js, Express, MongoDB</p></li>
+      <li id="stock"><h3><a href="https://github.com/maleklajili/gestion-de-stock">Gestion de stock</a></h3><p>Produits, commandes, production et expéditions. Chaque commande met le stock à jour.</p><p class="tags">C#, ASP.NET MVC, Entity Framework, MySQL</p></li>
+      <li id="filtrage"><h3><a href="https://github.com/maleklajili/front-filtrage">Filtrage de CV par IA</a></h3><p>Classement des candidatures par similarité sémantique avec une offre. Le dépôt contient l'interface Angular.</p><p class="tags">Angular, Spring Boot, Spring AI, pgVector</p></li>
+      <li id="rh"><h3>RH Management</h3><p>API de gestion des ressources humaines, avec authentification par jeton et envoi d'e&#8209;mails.</p><p class="tags">API REST, JWT, SMTP</p></li>
+      <li id="elearning"><h3>Plateforme e-learning</h3><p>Authentification, gestion des rôles et base de données, pendant mon stage chez Webup.</p><p class="tags">Laravel, MySQL</p></li>
+      <li id="steg"><h3>Application RH</h3><p>API sécurisée et gestion du personnel, pendant mon stage au CFPK STEG.</p><p class="tags">Node.js, Express, MongoDB</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="games">
+  <div class="band">
+    <h2>Jeux Unity</h2>
+    <article class="screw" id="screwpop">
+      <div>
+        <h3>Screw Pop</h3>
+        <p class="sub">Jeu de réflexion mobile, 2026</p>
+        <p>On dévisse des planches dans le bon ordre pour remplir des boîtes de couleur. Le jeu compte 150 niveaux, des défis du jour et de la semaine, une boutique et des missions.</p>
+        <p class="big"><strong>De 705 à 177</strong> appels de dessin par image après optimisation, mesurés dans l'éditeur sur des niveaux comparables.</p>
+        <p class="tags">Unity, C#, 66 tests automatisés</p>
+      </div>
+      <div class="trio">
+        <img class="phone" src="images/screwpop-nuit.webp" width="507" height="1100" loading="lazy" alt="Un niveau de Screw Pop sur fond de nuit">
+        <img class="phone" src="images/screwpop-carte.webp" width="600" height="1068" loading="lazy" alt="Carte des niveaux de Screw Pop">
+      </div>
+    </article>
+    <div class="two">
+      <article id="crystal">
+        <img src="images/crystal-match.webp" width="1200" height="675" loading="lazy" alt="Une partie de Crystal Clash, le joueur porte le cristal">
+        <h3>Crystal Clash</h3>
+        <p class="sub">Prototype, 2026</p>
+        <p>Un jeu de tir à la troisième personne, en 2 contre 2. Il faut garder le cristal 60 secondes, sur une île construite par le code.</p>
+        <p class="tags">Unity 6, C#, URP</p>
+      </article>
+      <article id="ile">
+        <img src="images/ile-nuit.webp" width="1200" height="675" loading="lazy" alt="La cabane du joueur la nuit dans Build and Survive 3D">
+        <h3>Build &amp; Survive 3D</h3>
+        <p class="sub">Prototype, 2026</p>
+        <p>Un jeu de survie sur une île : récolter, fabriquer, construire son abri et tenir la nuit. Jouable au doigt, au clavier ou à la manette.</p>
+        <p class="tags">Unity 6, C#, URP</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band more">
+  <h2>Autres projets</h2>
+  <ul class="rows">
+    <li id="films"><h3><a href="https://github.com/maleklajili/appmoviev2">Application de films</a></h3><p>Favoris, playlists et mise en relation de personnes aux goûts proches.</p><p class="tags">Ionic, Angular, Firebase, Capacitor</p></li>
+    <li id="jeu2d"><h3><a href="https://github.com/maleklajili/jeu2D">Jeu de plateforme 2D</a></h3><p>Combats, pièges et ennemis, réalisé à deux avec Bilong Emmanuel.</p><p class="tags">Unity, C#</p></li>
+    <li id="babycare"><h3>Baby Care</h3><p>Application mobile avec tests unitaires, d'intégration et de widgets.</p><p class="tags">Flutter, Firebase, GitHub Actions</p></li>
+    <li id="recettes"><h3>Application de recettes</h3><p>Une application iOS native.</p><p class="tags">SwiftUI</p></li>
+  </ul>
+</section>
+
+<section class="match" id="matching">
+  <div class="band">
+    <div class="ask">
+      <h2>Collez votre offre, voyez les projets qui s'en rapprochent</h2>
+      <p>J'ai écrit cet algorithme en Python pour CvTech, où il compare un profil à des offres d'emploi. Le voici adapté en JavaScript : il compare votre offre à mes projets.</p>
+      <div class="presets" id="presets"><span>Exemples :</span></div>
+      <label for="offer">Votre offre d'emploi</label>
+      <textarea id="offer" rows="7" spellcheck="false"></textarea>
+      <p class="note">Le calcul se fait dans votre navigateur, le texte n'est envoyé nulle part.</p>
+    </div>
+    <div>
+      <ol id="ranking" aria-live="polite"></ol>
+      <details>
+        <summary>Comment le score est calculé</summary>
+        <p>Il est noté sur 100. Il vient à 70 % de la similarité cosinus entre les textes, pondérés par TF-IDF, et à 30 % des technologies de l'offre présentes dans le projet. Un score bas est normal : une offre et une description de projet partagent peu de mots.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="band path" id="parcours">
+  <div>
+    <h2>Parcours</h2>
+    <ol class="time">
+      <li><b>Depuis août 2026</b><div><h3>Ingénieure junior, Proservice</h3><p>ERP de gestion scolaire en production, en équipe Scrum.</p></div></li>
+      <li><b>2026</b><div><h3>Projet de fin d'études, Proservice</h3><p>CvTech, réseau social professionnel et accompagnement carrière.</p></div></li>
+      <li><b>2023 à 2026</b><div><h3>Diplôme d'ingénieur, TEK-UP</h3><p>Développement web et mobile, mention Très Bien.</p></div></li>
+      <li><b>2025</b><div><h3>Stage, TEK-UP</h3><p>Application mobile gamifiée avec Flutter, Firebase et Node.js.</p></div></li>
+      <li><b>2023</b><div><h3>Stage, Webup</h3><p>Plateforme e-learning avec Laravel et MySQL.</p></div></li>
+      <li><b>2022</b><div><h3>Stage, CFPK STEG</h3><p>Application RH avec Node.js, Express et MongoDB.</p></div></li>
+      <li><b>2020 à 2023</b><div><h3>Licence en sciences informatiques</h3><p>ISI Le Kef.</p></div></li>
+    </ol>
+  </div>
+  <div>
+    <h2>Compétences</h2>
+    <dl>
+      <dt>Mobile</dt><dd>Flutter, Dart, SwiftUI, Ionic</dd>
+      <dt>Web</dt><dd>React, Angular, TypeScript, JavaScript, HTML, CSS, Tailwind, Bootstrap</dd>
+      <dt>Backend</dt><dd>Node.js, Express, Bun, NestJS, Spring Boot, ASP.NET, Laravel, API REST, JWT</dd>
+      <dt>IA</dt><dd>Intégration de LLM, Ollama, Spring AI, pgVector, Python</dd>
+      <dt>Données</dt><dd>MongoDB, PostgreSQL, MySQL, Firebase</dd>
+      <dt>Jeux</dt><dd>Unity, C#</dd>
+      <dt>Tests et livraison</dt><dd>Docker, GitHub Actions, GitLab CI/CD, tests unitaires et d'intégration</dd>
+      <dt>Langues</dt><dd>Arabe (langue maternelle), français (avancé), anglais (intermédiaire)</dd>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer id="contact">
+  <div class="band">
+    <h2>Écrivez-moi</h2>
+    <p><a class="mail" href="mailto:malekajili714@gmail.com">malekajili714@gmail.com</a></p>
+    <p class="links"><a href="https://www.linkedin.com/in/malek-lajili">LinkedIn</a><a href="https://github.com/maleklajili">GitHub</a><span>Ben Arous, Tunis</span></p>
+  </div>
+</footer>
+<script src="matching.js"></script>
+</body>
+</html>
