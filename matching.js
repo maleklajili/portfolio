@@ -95,15 +95,26 @@
 
   const draw = () => {
     const results = rank(field.value);
+    const avant = new Map([...list.children].map(li => [li.dataset.id, li]));
+    const places = new Map([...avant].map(([id, li]) => [id, li.offsetTop]));
     list.replaceChildren(...results.map(r => {
-      const li = el('li'), top = el('div', 'top'), a = el('a', '', r.name), bar = el('div', 'bar'), fill = el('i');
-      a.href = '#' + r.id;
-      top.append(a, el('span', '', r.score + ' / 100'));
-      fill.style.width = r.score + '%';
-      bar.append(fill);
-      li.append(top, bar, el('p', '', 'En commun : ' + r.common.join(', ')));
+      let li = avant.get(r.id);
+      if (!li) {
+        li = el('li'); li.dataset.id = r.id;
+        const top = el('div', 'top'), a = el('a', '', r.name), bar = el('div', 'bar');
+        a.href = '#' + r.id; bar.append(el('i'));
+        top.append(a, el('span')); li.append(top, bar, el('p'));
+      }
+      li.querySelector('.top span').textContent = r.score + ' / 100';
+      li.querySelector('p').textContent = 'En commun : ' + r.common.join(', ');
+      li.querySelector('.bar i').style.width = r.score + '%';
       return li;
     }));
+    // Chaque projet glisse de son ancienne place à la nouvelle
+    if (avant.size && !matchMedia('(prefers-reduced-motion: reduce)').matches) for (const li of list.children) {
+      const y = places.has(li.dataset.id) ? places.get(li.dataset.id) - li.offsetTop : 60;
+      if (y) li.animate([{ transform: `translateY(${y}px)` }, { transform: 'none' }], { duration: 650, easing: 'cubic-bezier(.2,1,.3,1)' });
+    }
     if (!results.length) list.append(el('li', '', field.value.trim()
       ? "Aucun projet ne partage de mots avec ce texte. Essayez d'y ajouter les technologies demandées."
       : "Collez le texte d'une offre pour voir le classement."));
