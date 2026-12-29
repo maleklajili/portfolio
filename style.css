@@ -53,7 +53,7 @@ h1{font-size:clamp(38px,4.6vw,62px);font-weight:740;letter-spacing:-.01em;line-h
 .phones .c{transform:translate(-3%,17%)}
 
 /* Repères */
-.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px clamp(20px,3vw,48px);padding-block:clamp(32px,3.4vw,52px)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px clamp(20px,3vw,48px);padding-block:clamp(32px,3.4vw,52px)}
 .facts dt{font-weight:700;font-size:17px}
 .facts dd{margin:4px 0 0;color:var(--soft)}
 #projets{padding-top:clamp(28px,3vw,48px)}
@@ -105,7 +105,14 @@ figcaption{margin-top:12px;font-size:15px;color:#cdebee}
 
 /* Jeux */
 .games{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px clamp(20px,3vw,44px);margin-top:36px}
-.games img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin-bottom:20px}
+.games.two{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:clamp(40px,5vw,72px)}
+.vis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:20px}
+.vis a{display:block;border-radius:10px;overflow:hidden}
+.vis a:first-child{grid-column:1/-1}
+.vis img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top}
+.vis.tel{grid-template-columns:repeat(3,minmax(0,1fr));align-items:center;gap:12px;padding:16px;aspect-ratio:1.165;border-radius:10px;background:var(--panel)}
+.vis.tel a:first-child{grid-column:auto}
+.vis.tel img{aspect-ratio:auto}
 .games h3{font-size:24px}
 .games p{margin-top:10px}
 
@@ -113,7 +120,7 @@ figcaption{margin-top:12px;font-size:15px;color:#cdebee}
 .match{background:var(--sea);color:#fff}
 .match .band{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,5vw,80px)}
 .ask>*+*{margin-top:16px}
-.match .note{color:#d5eef0}
+.match .note,.web .note{color:#d5eef0}
 .presets{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .presets button{font:600 16px/1 "Rethink Sans",system-ui,sans-serif;min-height:44px;padding:0 16px;border-radius:10px;border:2px solid #fff;background:none;color:inherit;cursor:pointer}
 .presets button:hover{background:#fff3}
@@ -163,7 +170,7 @@ footer a{color:#fff}
   html{scroll-padding-top:112px}
   nav .band{padding-block:6px 4px;justify-content:space-between;gap:0 10px}
   nav .name{flex-basis:100%;padding-bottom:2px}
-  .games,.scope{grid-template-columns:minmax(0,1fr)}
+  .games,.games.two,.scope{grid-template-columns:minmax(0,1fr)}
   .shots.cv{grid-template-columns:repeat(2,minmax(0,1fr));height:auto;padding-bottom:20px}
   .shots.cv .phone:nth-child(2){margin-top:0}
   .shots.cv .doc{grid-column:1/-1}
